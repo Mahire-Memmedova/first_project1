@@ -1,0 +1,14 @@
+/Users/a1234/RiderProjects/Ncapsulation/Ncapsulation/bin/Debug/net10.0/Ncapsulation
+/Users/a1234/RiderProjects/Ncapsulation/Ncapsulation/bin/Debug/net10.0/Ncapsulation.deps.json
+/Users/a1234/RiderProjects/Ncapsulation/Ncapsulation/bin/Debug/net10.0/Ncapsulation.runtimeconfig.json
+/Users/a1234/RiderProjects/Ncapsulation/Ncapsulation/bin/Debug/net10.0/Ncapsulation.dll
+/Users/a1234/RiderProjects/Ncapsulation/Ncapsulation/bin/Debug/net10.0/Ncapsulation.pdb
+/Users/a1234/RiderProjects/Ncapsulation/Ncapsulation/obj/Debug/net10.0/Ncapsulation.GeneratedMSBuildEditorConfig.editorconfig
+/Users/a1234/RiderProjects/Ncapsulation/Ncapsulation/obj/Debug/net10.0/Ncapsulation.AssemblyInfoInputs.cache
+/Users/a1234/RiderProjects/Ncapsulation/Ncapsulation/obj/Debug/net10.0/Ncapsulation.AssemblyInfo.cs
+/Users/a1234/RiderProjects/Ncapsulation/Ncapsulation/obj/Debug/net10.0/Ncapsulation.csproj.CoreCompileInputs.cache
+/Users/a1234/RiderProjects/Ncapsulation/Ncapsulation/obj/Debug/net10.0/Ncapsulation.dll
+/Users/a1234/RiderProjects/Ncapsulation/Ncapsulation/obj/Debug/net10.0/refint/Ncapsulation.dll
+/Users/a1234/RiderProjects/Ncapsulation/Ncapsulation/obj/Debug/net10.0/Ncapsulation.pdb
+/Users/a1234/RiderProjects/Ncapsulation/Ncapsulation/obj/Debug/net10.0/Ncapsulation.genruntimeconfig.cache
+/Users/a1234/RiderProjects/Ncapsulation/Ncapsulation/obj/Debug/net10.0/ref/Ncapsulation.dll
